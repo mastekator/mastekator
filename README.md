@@ -1,20 +1,20 @@
-## <img src="https://raw.githubusercontent.com/extremecodetv/extremecodetv/master/wave.gif" width="25px"> Hi there! 
-
-My name is Maxim and I'm a frontend software engineer. Currently living in Indonesia. 
-
-### 🔧 Technologies & Tools
-
-![](https://img.shields.io/badge/Editor-IntelliJIDEA-informational?style=flat-square&logo=IntelliJ-IDEA&logoColor=white&color=5194f0)
-![](https://img.shields.io/badge/Code-react-informational?style=flat-square&logo=react&logoColor=white&color=5194f0)
-![](https://img.shields.io/badge/Code-TypeScript-informational?style=flat-square&logo=typescript&logoColor=white&color=5194f0)
-![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat-square&logo=javascript&logoColor=white&color=5194f0)
-
-### 📈 GitHub Stats
 <p align="center">
-  <table>
-  <tr>
-      <td><img width="550px" align="left" src="https://github-readme-stats.vercel.app/api?username=mastekator&hide_border=true&count_private=false&layout=compact&hide_title=true&show_icons=true&theme=buefy&icon_color=5194f0&bg_color=fff" /></td>
-      <td><img width="550px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mastekator&hide=html&layout=compact&hide_border=true&hide_title=true&theme=buefy&icon_color=5194f0&bg_color=fff"/></td>
-  </tr>   
-</table>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg">
+    <img alt="Hi, I'm Maksim. I build open-source apps that keep your data yours. A smiling ink blot climbs out of a textbook, next to it a cheerful salad bowl and a small storm cloud." src="assets/hello-light.svg">
+  </picture>
 </p>
+
+<p align="center">
+  <a href="https://github.com/mastekator/OpenCalorieTracker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/calorie-dark.svg"><img width="270" alt="OpenCalorieTracker. Snap a plate, get the numbers." src="assets/calorie-light.svg"></picture></a>
+  <a href="https://github.com/mastekator/OpenPagelex"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pagelex-dark.svg"><img width="270" alt="OpenPagelex. Learn a language from your own textbook." src="assets/pagelex-light.svg"></picture></a>
+  <a href="https://github.com/mastekator/ha-bmkg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bmkg-dark.svg"><img width="270" alt="ha-bmkg. Storms and quakes in Home Assistant." src="assets/bmkg-light.svg"></picture></a>
+</p>
+
+### What's new
+
+<!-- releases:start -->
+- **[OpenCalorieTracker 0.9.0](https://github.com/mastekator/OpenCalorieTracker/releases/latest)**, 21 Dec 2026. No install needed to look around: [try the live demo](https://mastekator.github.io/OpenCalorieTracker/demo/).
+- **[OpenPagelex](https://github.com/mastekator/OpenPagelex)**, first version in the works for iPhone and Android.
+- **[ha-bmkg 0.1.1](https://github.com/mastekator/ha-bmkg/releases/latest)**, 17 Nov 2026.
+<!-- releases:end -->
