@@ -1,5 +1,6 @@
 """Puts the latest release of each project into README.md, between the releases markers."""
 import json
+import os
 import re
 import urllib.error
 import urllib.request
@@ -16,8 +17,11 @@ PROJECTS = [
 
 
 def latest(repo):
+    # the token only lifts the rate limit that anonymous requests share on the runners
+    headers = {"Authorization": f"Bearer {os.environ['GH_TOKEN']}"} if os.environ.get("GH_TOKEN") else {}
+    request = urllib.request.Request(f"https://api.github.com/repos/mastekator/{repo}/releases/latest", headers=headers)
     try:
-        with urllib.request.urlopen(f"https://api.github.com/repos/mastekator/{repo}/releases/latest", timeout=30) as r:
+        with urllib.request.urlopen(request, timeout=30) as r:
             return json.load(r)
     except urllib.error.HTTPError as e:
         if e.code == 404:  # no release yet; any other error stops the run and leaves README as it is

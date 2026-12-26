@@ -11,6 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: python3 .github/update-releases.py
+        env:
+          GH_TOKEN: ${{ github.token }}
       - run: |
           git diff --quiet && exit 0
           git config user.name "github-actions[bot]"
