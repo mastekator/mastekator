@@ -14,7 +14,7 @@
 ### What's new
 
 <!-- releases:start -->
-- **[OpenCalorieTracker 0.9.0](https://github.com/mastekator/OpenCalorieTracker/releases/latest)**, 21 Dec 2026. No install needed to look around: [try the live demo](https://mastekator.github.io/OpenCalorieTracker/demo/).
+- **[OpenCalorieTracker 0.9.1](https://github.com/mastekator/OpenCalorieTracker/releases/latest)**, 30 Dec 2026. No install needed to look around: [try the live demo](https://mastekator.github.io/OpenCalorieTracker/demo/).
 - **[OpenPagelex](https://github.com/mastekator/OpenPagelex)**, first version in the works for iPhone and Android.
 - **[ha-bmkg 0.1.1](https://github.com/mastekator/ha-bmkg/releases/latest)**, 17 Nov 2026.
 <!-- releases:end -->
