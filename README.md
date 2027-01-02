@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/mastekator/OpenCalorieTracker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/calorie-dark.svg"><img width="270" alt="OpenCalorieTracker. Snap a plate, get the numbers." src="assets/calorie-light.svg"></picture></a>
-  <a href="https://github.com/mastekator/OpenPagelex"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pagelex-dark.svg"><img width="270" alt="OpenPagelex. Learn a language from your own textbook." src="assets/pagelex-light.svg"></picture></a>
+  <a href="https://github.com/mastekator/OpenPagelex"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pagelex-dark.svg"><img width="270" alt="OpenPagelex. Learn a new language through the ones you already know." src="assets/pagelex-light.svg"></picture></a>
   <a href="https://github.com/mastekator/ha-bmkg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bmkg-dark.svg"><img width="270" alt="ha-bmkg. Storms and quakes in Home Assistant." src="assets/bmkg-light.svg"></picture></a>
 </p>
 
